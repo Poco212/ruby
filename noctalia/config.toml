@@ -62,3 +62,9 @@ left = "exec code"
 
 [widget.power_profile]
 type = "power_profile"
+
+[widget.battery]
+type = "battery"
+device = "BAT0"
+hide_when_full = false
+hide_when_plugged = false
