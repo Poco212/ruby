@@ -1,0 +1,64 @@
+# Theme
+[theme]
+mode = "dark"            
+source = "builtin"       
+builtin = "Noctalia"   
+
+[shell]
+font = "JetBrainsMono Nerd Font"
+
+# Bar
+[bar]
+order = ["default"]
+
+[bar.default]
+enabled = true
+position = "top"         
+background_opacity = 0.7 
+start = ["launcher", "clock", "btn_chrome", "btn_firefox", "btn_nautilus", "btn_kitty", "btn_vscode", "power_profile",]
+center = ["workspaces"]
+end = ["cpu", "ram", "tray", "network", "volume", "battery", "bluetooth", "session"]
+
+
+# widget settings
+[widget.clock]
+type = "clock"
+format = "{:%I:%M:%S %p}"
+
+[widget.btn_chrome]
+type = "custom_button"
+glyph = "brand-chrome"
+
+[widget.btn_chrome.actions]
+left = "exec flatpak run com.google.Chrome"
+
+[widget.btn_firefox]
+type = "custom_button"
+glyph = "brand-firefox"
+
+[widget.btn_firefox.actions]
+left = "exec firefox-developer-edition"
+
+[widget.btn_nautilus]
+type = "custom_button"
+glyph = "folder"
+
+[widget.btn_nautilus.actions]
+left = "exec nautilus"
+
+[widget.btn_kitty]
+type = "custom_button"
+glyph = "terminal-2"
+
+[widget.btn_kitty.actions]
+left = "exec kitty"
+
+[widget.btn_vscode]
+type = "custom_button"
+glyph = "brand-vscode"
+
+[widget.btn_vscode.actions]
+left = "exec code"
+
+[widget.power_profile]
+type = "power_profile"
